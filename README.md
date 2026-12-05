@@ -17,3 +17,5 @@ Milk and Caramel).
 
 **Interface Consistency:** All components (basic coffee and additions) should share a common 
 interface so that additions can wrap other additions or the base coffee. 
+
+<img width="715" height="806" alt="image" src="https://github.com/user-attachments/assets/77f8f47a-cff8-43c4-b04e-ff523a59833e" />
